@@ -8,10 +8,7 @@
 
 int main(){
     std::ifstream file ("./inputs/day1.txt");
-
-    if (!file.is_open()){
-        return 1;
-    }
+    if (!file.is_open()) return 1;
     
     std::array<unsigned int, 1000uz> bucket;
     std::set<unsigned int> unique;
